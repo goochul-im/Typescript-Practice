@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "es2016", // Js로 변환할 때 어떤 문법 수준으로?
+    "module": "commonjs", // 모듈 방식
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true, // 타입 검사를 얼마나 엄격히 할 것인가?
+    "skipLibCheck": true,
+    "outDir": "dist" // 컴파일 결과물을 어디다가 둘 것인가?
+  },
+  "include": ["src"]
+}
